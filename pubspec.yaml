@@ -1,0 +1,94 @@
+name: medconnect_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.1.1
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  badges: ^3.1.2
+  mime: ^1.0.5
+  http_parser: ^4.0.2
+  http: ^0.13.5
+  flutter_toastr: ^1.0.0
+  fluttertoast: ^9.0.0
+  url_launcher: ^6.2.0
+  intl: ^0.19.0
+  file_picker: ^8.0.0+1
+  image_picker: ^1.1.0
+  flutter_icons_plus: ^1.0.3
+  shimmer: ^3.0.0
+  dio: ^5.9.2
+  pusher_channels_flutter: ^2.6.0
+  
+  
+  
+  webview_flutter: ^4.4.2
+  flutter_inappwebview: ^6.1.5
+  
+ 
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_24pt-Regular.ttf
+        - asset: assets/fonts/Inter_24pt-Bold.ttf
+          weight: 700
+
+  assets:
+    - assets/images/first_image.png
+    - assets/images/second_image.png
+    - assets/images/third_image.png
+    - assets/images/intro_BackGround.png
+    - assets/images/logoPNG.png
+    - assets/images/Defibrillator.png
+    - assets/images/Stetho_Scope.png
+    - assets/images/surgical_light_system.png
+    - assets/images/UltraSound_system.png
+    - assets/images/ventilator_banner.png
+    - assets/images/X-ray_machine.png
+    - assets/images/MRI_Machine.png
+    - assets/images/ventilator.png
+    - assets/images/surgical.png
+    - assets/images/fly.png
+    - assets/images/laboratory.png
+    - assets/images/imageSteth1.png
+    - assets/images/imageSteth2.png
+    - assets/images/imageSteth3.png
+    - assets/images/imageXray1.png
+    - assets/images/imageXray2.png
+    - assets/images/imageXray3.png
+    - assets/images/imageUltra1.png
+    - assets/images/imageUltra2.png
+    - assets/images/imageUltra3.png
+    - assets/images/imageVent1.png
+    - assets/images/imageVent2.png
+    - assets/images/imageVent3.png
+    - assets/images/imageDef1.png
+    - assets/images/imageDef2.png
+    - assets/images/imageDef3.png
+    - assets/images/imageMRI1.png
+    - assets/images/imageMRI2.png
+    - assets/images/imageMRI3.png
+    - assets/images/imageSurg1.png
+    - assets/images/imageSurg2.png
+    - assets/images/imageSurg3.png
+    - assets/images/doctorProfile.png
